@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Expedito Farias de Melo — Portfólio</title>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="#home"><span class="logo-dot"></span>Expedito.dev</a>
+<nav aria-label="Navegação principal" class="top-nav">
+<button aria-label="Abrir menu" class="nav-toggle"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span></button>
+<ul class="nav-list">
+<li><a href="#home">Início</a></li>
+<li><a href="#servicos">Serviços</a></li>
+<li><a href="#portfolio">Portfólio</a></li>
+<li><a href="#sobre">Sobre</a></li>
+<li><a class="btn sm" href="#contato">Contato</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+<!-- HERO -->
+<section class="section hero" id="home">
+<div class="container hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">Desenvolvedor Front-End / Full Stack</p>
+<h1 class="display">Desenvolvo aplicações web <span class="grad">modernas, rápidas</span> e funcionais.</h1>
+<p class="lead">Crio sites, sistemas web, MVPs e interfaces responsivas com foco em usabilidade, performance e organização de código. Trabalho com React, TypeScript, TailwindCSS, Supabase, Django REST Framework, FastAPI, PostgreSQL e Vercel para transformar ideias em produtos digitais prontos para uso real.</p>
+<div class="hero-actions">
+<a class="btn" href="#portfolio">Ver Portfólio</a>
+<a class="btn ghost" href="#contato">Entrar em Contato</a>
+</div>
+</div>
+<div class="hero-art">
+<div class="glow"></div>
+<img alt="Foto de Expedito" class="hero-img" src="assets/fotos/avatar.jpg"/>
+</div>
+</div>
+</section>
+<!-- SERVIÇOS -->
+<section class="section" id="servicos">
+<div class="container">
+<h2 class="section-title">Serviços</h2>
+<div class="cards-grid">
+<article class="card">
+<div class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
+<h3>Websites & Landing Pages</h3>
+<p>Criação de sites modernos, responsivos e otimizados para apresentar negócios, produtos ou serviços com visual profissional, boa performance e foco em conversão.</p>
+</article>
+<article class="card">
+<div class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></div>
+<h3>Sistemas Web & MVPs</h3>
+<p>Desenvolvimento de aplicações web e MVPs funcionais para validar ideias rapidamente, com interface organizada, fluxo de usuário bem pensado e integração com backend.</p>
+</article>
+<article class="card">
+<div class="icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></div>
+<h3>APIs & Integrações</h3>
+<p>Integração com APIs REST, autenticação, bancos de dados, Supabase, Django REST Framework e FastAPI para conectar interfaces modernas a soluções reais.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- PORTFÓLIO -->
+<section class="section" id="portfolio">
+<div class="container">
+<div class="section-head">
+<h2 class="section-title">Portfólio</h2>
+<div class="filters" role="tablist">
+<button class="filter-btn active" data-filter="all">Todos</button>
+<button class="filter-btn" data-filter="saas">SaaS</button>
+<button class="filter-btn" data-filter="web">Web</button>
+</div>
+</div>
+<div class="projects-grid">
+<!-- FEATURED: SaaS Projects -->
+<a class="project card featured" data-cat="saas" href="https://www.vitriniz.com.br/" rel="noreferrer" target="_blank">
+<div class="featured-badge">Destaque</div>
+<img alt="Vitriniz — Plataforma SaaS de comércio local" src="assets/fotos/Vitriniz.png"/>
+<div class="project-info">
+<div>
+<h3>Vitriniz</h3>
+<p class="project-desc">Plataforma SaaS de comércio local — Supabase, Vercel, sistema de login e vitrine online para pequenos lojistas.</p>
+</div>
+<span class="tag saas">SaaS</span>
+</div>
+</a>
+<a class="project card featured" data-cat="saas" href="https://aluguepsicina.vercel.app/" rel="noreferrer" target="_blank">
+<div class="featured-badge">Destaque</div>
+<img alt="MVP Aluguel de Piscinas" src="assets/fotos/AluguePiscina.png"/>
+<div class="project-info">
+<div>
+<h3>MVP Aluguel de Piscinas</h3>
+<p class="project-desc">Marketplace de reservas de piscinas — Supabase, Vercel, fluxo de reserva e validação de produto.</p>
+</div>
+<span class="tag saas">SaaS</span>
+</div>
+</a>
+<!-- Web Projects -->
+            <a class="project card" data-cat="web" href="https://github.com/ExpeditoZ/FlexBlog" rel="noreferrer" target="_blank">
+              <img alt="FlexBlog" src="assets/fotos/FlexBlog.png"/>
+              <div class="project-info">
+                <div>
+                  <h3>FlexBlog</h3>
+                  <p class="project-desc">Página moderna com Flexbox — semântica, responsividade e composição de layouts com CSS puro.</p>
+                </div>
+                <span class="tag">Web</span>
+              </div>
+            </a>
+            <a class="project card" data-cat="web" href="https://github.com/ExpeditoZ/WildBeast-HTMLCSSGridLayout" rel="noreferrer" target="_blank">
+              <img alt="WildBeast" src="assets/fotos/WildBeast.png"/>
+              <div class="project-info">
+                <div>
+                  <h3>WildBeast (Grid Layout)</h3>
+                  <p class="project-desc">Interface editorial com CSS Grid Layout — organização de conteúdo, colunas e responsividade.</p>
+                </div>
+                <span class="tag">Web</span>
+              </div>
+            </a>
+            <a class="project card" data-cat="web" href="https://github.com/ExpeditoZ/BikCraft" rel="noreferrer" target="_blank">
+              <img alt="BikCraft" src="assets/fotos/BikCraft.png"/>
+              <div class="project-info">
+                <div>
+                  <h3>BikCraft</h3>
+                  <p class="project-desc">Site institucional/e-commerce — landing pages, navegação estruturada e foco em conversão.</p>
+                </div>
+                <span class="tag">Web</span>
+              </div>
+            </a>
+            <a class="project card" data-cat="web" href="https://github.com/ExpeditoZ/cardapio_online" rel="noreferrer" target="_blank">
+              <img alt="Cardápio Online" src="assets/fotos/CardapioOnline.png"/>
+              <div class="project-info">
+                <div>
+                  <h3>Cardápio Online (Vite + Tailwind)</h3>
+                  <p class="project-desc">Vitrine digital de alimentos com Vite e TailwindCSS — produtos, preços e ações de pedido.</p>
+                </div>
+                <span class="tag">Web</span>
+              </div>
+            </a>
+          </div>
+</div>
+</section>
+<!-- SOBRE -->
+<section class="section" id="sobre">
+<div class="container about-grid">
+<div>
+<h2 class="section-title">Sobre mim</h2>
+<p>Sou Desenvolvedor Front-End / Full Stack Júnior e Tecnólogo em Análise e Desenvolvimento de Sistemas pelo IFCE. Tenho experiência prática na construção de sistemas web, MVPs, landing pages e aplicações com foco em usabilidade, responsividade, organização de código e entrega rápida. Trabalho com tecnologias como HTML, CSS, JavaScript, TypeScript, React, Vite, TailwindCSS, APIs REST, Supabase, Django REST Framework, FastAPI e PostgreSQL, além de utilizar ferramentas modernas como Git, GitHub, Docker, Vercel e inteligência artificial avançada para acelerar o desenvolvimento com qualidade.</p>
+<p class="about-extra">Tenho perfil proativo, facilidade para resolver problemas, adaptar soluções e transformar ideias em produtos funcionais. Minha atuação une desenvolvimento de interfaces modernas, integrações com backend, banco de dados e visão de produto, sempre buscando criar experiências digitais simples, eficientes e bem estruturadas.</p>
+<ul class="ticks">
+<li><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Front-End moderno com React, TypeScript, Vite e TailwindCSS</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Back-End, APIs REST, autenticação e integrações com Supabase/Django/FastAPI</li>
+<li><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Banco de dados, deploy, Docker e desenvolvimento ágil de MVPs</li>
+</ul>
+<div class="about-actions">
+<a class="btn" href="#contato">Vamos conversar</a>
+<a class="btn ghost" href="#portfolio">Ver trabalhos</a>
+</div>
+</div>
+<aside class="about-card card">
+<h3>Habilidades</h3>
+<div class="skills-categories">
+  <div class="skill-category">
+    <h4 class="skill-cat-title cat-frontend"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg> Front-End</h4>
+    <div class="skills-grid">
+      <span class="skill">HTML5</span>
+      <span class="skill">CSS3</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">TypeScript</span>
+      <span class="skill">React</span>
+      <span class="skill">Vite</span>
+      <span class="skill">TailwindCSS</span>
+      <span class="skill">Responsividade</span>
+      <span class="skill">UI Design</span>
+    </div>
+  </div>
+  <div class="skill-category">
+    <h4 class="skill-cat-title cat-backend"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></svg> Back-End</h4>
+    <div class="skills-grid">
+      <span class="skill">Python</span>
+      <span class="skill">FastAPI</span>
+      <span class="skill">Django</span>
+      <span class="skill">Django REST</span>
+      <span class="skill">APIs REST</span>
+      <span class="skill">JWT</span>
+      <span class="skill">Integrações</span>
+    </div>
+  </div>
+  <div class="skill-category">
+    <h4 class="skill-cat-title cat-deploy"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg> Banco &amp; Deploy</h4>
+    <div class="skills-grid">
+      <span class="skill">PostgreSQL</span>
+      <span class="skill">MySQL</span>
+      <span class="skill">SQLite</span>
+      <span class="skill">Supabase</span>
+      <span class="skill">Docker</span>
+      <span class="skill">Vercel</span>
+      <span class="skill">Git</span>
+      <span class="skill">GitHub</span>
+    </div>
+  </div>
+  <div class="skill-category">
+    <h4 class="skill-cat-title cat-extras"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg> Diferenciais</h4>
+    <div class="skills-grid">
+      <span class="skill">IA no Dev</span>
+      <span class="skill">Eng. de Prompts</span>
+      <span class="skill">MVPs</span>
+      <span class="skill">Resolução de Bugs</span>
+      <span class="skill">Produto Digital</span>
+    </div>
+  </div>
+</div>
+</aside>
+</div>
+</section>
+<!-- CONTATO -->
+<section class="section contact" id="contato">
+<div class="container contact-grid">
+<div>
+<h2 class="section-title">Contato</h2>
+<p>Aberto para novos projetos e parcerias. Mande uma mensagem e vamos construir algo incrível.</p>
+<div class="contact-actions">
+<a class="btn" href="mailto:expedito.farias.melo2003@gmail.com">E-mail</a>
+<a class="btn ghost" href="https://github.com/ExpeditoZ" rel="noreferrer" target="_blank">GitHub</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/expedito-farias-de-melo-259b55342/" rel="noreferrer" target="_blank">LinkedIn</a>
+</div>
+</div>
+<aside class="card contact-card">
+<h3>Disponibilidade</h3>
+<p>Estágio / Júnior — Disponível para contratação</p>
+<div class="badges">
+<span class="badge">Remoto</span>
+<span class="badge">BR/PT-BR</span>
+<span class="badge">Fuso 3-UTC</span>
+</div>
+</aside>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<small>© <span id="year"></span> Expedito F. de Melo</small>
+</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
