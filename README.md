@@ -13,14 +13,14 @@ O site é só HTML, CSS e JavaScript, sem build e sem dependências. Isso signif
 | Sobre mim | Resumo, botões, dados de contato, formação, cursos e idiomas |
 | Experiência | Meridas AI, Kodland e CIDITS/IFCE, numa linha do tempo |
 | Habilidades | Tecnologias por área, mais o que estou estudando |
-| Projetos | ProspectFlow, VitriniZ, Smary, Farmácia Progresso, Agente de IA, Compraki e PsiClínica, cada um com ficha detalhada |
+| Projetos | Projetos com demo online (ex.: Busca Inteligente em PDFs), cada um com ficha detalhada, link da demo e do código |
 | Currículo.pdf | Botões para baixar ou abrir o PDF |
 | Contato | Copiar e-mail, LinkedIn, GitHub e formulário |
 
 O site também tem estes recursos:
 
 - **Menu Iniciar** com todos os programas, troca de idioma (PT/EN) e a **versão simples**, que mostra todo o conteúdo numa página corrida (bom para leitores de tela e para quem quer ler rápido).
-- **Links diretos**: `#sobre`, `#experiencia`, `#habilidades`, `#projetos`, `#projetos/vitriniz`, `#curriculo` e `#contato`. Por exemplo, `https://expeditoz.github.io/portfolio/#projetos/prospectflow` abre direto o ProspectFlow.
+- **Links diretos**: `#sobre`, `#experiencia`, `#habilidades`, `#projetos`, `#projetos/busca-pdf`, `#curriculo` e `#contato`. Por exemplo, `https://expeditoz.github.io/portfolio/#projetos/busca-pdf` abre direto a Busca Inteligente em PDFs.
 - **Tela de boot** de 1,5 s na primeira visita da sessão. Ela não aparece em links diretos nem para quem desativou animações.
 - **Celular**: no celular, as janelas abrem em tela cheia e os ícones viram uma grade, como uma tela inicial.
 - **Acessibilidade**: dá para navegar por Tab e Enter, a tecla Esc fecha a janela ativa, e as animações são respeitadas (`prefers-reduced-motion`).

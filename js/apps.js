@@ -1,6 +1,6 @@
 /*
  * Os "programas" do desktop: cada um desenha o conteúdo da sua janela.
- * IDs viram links: #sobre, #experiencia, #habilidades, #projetos/vitriniz, #curriculo, #contato
+ * IDs viram links: #sobre, #experiencia, #habilidades, #projetos/busca-pdf, #curriculo, #contato
  */
 (function () {
   "use strict";
