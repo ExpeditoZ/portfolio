@@ -186,6 +186,40 @@ window.PORTFOLIO = {
         { label: { pt: "Ver código no GitHub", en: "View code on GitHub" }, url: "https://github.com/ExpeditoZ/pedidos-offline" }
       ],
       aiNote: true
+    },
+    {
+      id: "extrato-claro",
+      folder: "demos",
+      title: { pt: "Extrato Claro — finanças pessoais", en: "Extrato Claro — personal finance" },
+      period: { pt: "Dados + classificação", en: "Data + classification" },
+      badge: { pt: "Demo online", en: "Live demo" },
+      badgeKind: "ok",
+      summary: {
+        pt: "Importa o extrato do banco (OFX ou CSV), categoriza os gastos sozinho e mostra para onde vai o dinheiro. Tudo no navegador: o extrato não sai do computador.",
+        en: "Imports bank statements (OFX or CSV), categorizes spending automatically and shows where the money goes. Everything runs in the browser: the statement never leaves the computer."
+      },
+      highlights: {
+        pt: [
+          "<b>Parsers próprios de OFX e CSV</b>: detecta separador, cabeçalho, colunas e formatos brasileiros de data e valor (Nubank, Inter, débito/crédito separados); <b>ids estáveis</b> permitem reimportar sem duplicar.",
+          "Categorização em camadas: regras do usuário, memória das correções, 94 regras prontas para o comércio brasileiro e um <b>classificador Naive Bayes escrito do zero</b> que aprende com as correções e mostra a confiança.",
+          "Corrigir uma categoria pode virar <b>regra</b> aplicada às transações parecidas; correções manuais nunca são sobrescritas.",
+          "Painel com gastos por categoria, entradas × saídas de 6 meses, <b>detecção de gastos recorrentes</b> (assinaturas e contas fixas) e orçamento por categoria; gráficos acessíveis com tabela alternativa e tema escuro.",
+          "<b>55 testes</b> unitários e de banco (Vitest) e <b>10 execuções de ponta a ponta</b> com <b>Playwright</b> em desktop e celular; deploy só com testes verdes."
+        ],
+        en: [
+          "<b>Hand-written OFX and CSV parsers</b>: detect delimiter, header, columns and Brazilian date and amount formats (Nubank, Inter, split debit/credit columns); <b>stable ids</b> make re-imports duplicate-free.",
+          "Layered categorization: user rules, memory of past corrections, 94 built-in rules for Brazilian merchants and a <b>Naive Bayes classifier written from scratch</b> that learns from corrections and shows its confidence.",
+          "A correction can become a <b>rule</b> applied to similar transactions; manual corrections are never overwritten.",
+          "Dashboard with spending by category, 6-month income vs. expenses, <b>recurring expense detection</b> (subscriptions and fixed bills) and per-category budgets; accessible charts with a table view and dark theme.",
+          "<b>55 unit and database tests</b> (Vitest) and <b>10 end-to-end runs</b> with <b>Playwright</b> on desktop and mobile; deploys only when tests pass."
+        ]
+      },
+      tech: ["React", "TypeScript", "IndexedDB", "Dexie", "Naive Bayes", "OFX/CSV", "Vitest", "Playwright", "GitHub Actions"],
+      links: [
+        { label: { pt: "Abrir a demo", en: "Open the demo" }, url: "https://expeditoz.github.io/financas/" },
+        { label: { pt: "Ver código no GitHub", en: "View code on GitHub" }, url: "https://github.com/ExpeditoZ/financas" }
+      ],
+      aiNote: true
     }
   ],
 
