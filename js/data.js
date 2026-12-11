@@ -115,10 +115,45 @@ window.PORTFOLIO = {
   ],
 
   projectFolders: [
+    { id: "produtos", label: { pt: "Produtos", en: "Products" } },
     { id: "demos", label: { pt: "Projetos com demo online", en: "Projects with live demo" } }
   ],
 
   projects: [
+    {
+      id: "prospectflow",
+      folder: "produtos",
+      title: "ProspectFlow",
+      period: { pt: "Projeto comercial", en: "Commercial project" },
+      badge: { pt: "Comercial · entregue", en: "Commercial · delivered" },
+      badgeKind: "ok",
+      summary: {
+        pt: "Aplicação desktop comercial, feita sob demanda para um cliente, que centraliza a prospecção de leads: busca, captura automática de contatos públicos, gestão e exportação.",
+        en: "Commercial desktop application built for a client that centralizes lead prospecting: search, automatic capture of public contacts, management and export."
+      },
+      highlights: {
+        pt: [
+          "Arquitetura em camadas: interface <b>React/TypeScript</b>, processo <b>Electron/Node.js</b> com navegador integrado, serviços <b>Python/FastAPI</b> e <b>PostgreSQL/Supabase</b>.",
+          "Automações próprias para Google Maps, YouTube, Threads e X; os leads aparecem no painel enquanto a captura ainda está rodando.",
+          "Base de leads unificada com busca, filtros por plataforma, temperatura e status, histórico de execuções e exportação <b>XLSX</b>.",
+          "Autenticação, planos, cotas de uso e pagamento via <b>PIX</b> (Mercado Pago).",
+          "Depuração entre camadas com logs, payloads e estados persistidos, para casos em que o serviço processava um lead e a tela não mostrava."
+        ],
+        en: [
+          "Layered architecture: <b>React/TypeScript</b> UI, <b>Electron/Node.js</b> process with an embedded browser, <b>Python/FastAPI</b> services and <b>PostgreSQL/Supabase</b>.",
+          "Custom automations for Google Maps, YouTube, Threads and X; leads show up in the panel while the capture is still running.",
+          "Unified lead base with search, filters by platform, temperature and status, run history and <b>XLSX</b> export.",
+          "Authentication, plans, usage quotas and <b>PIX</b> payments (Mercado Pago).",
+          "Cross-layer debugging with logs, payloads and persisted state, for cases where the service processed a lead but the UI did not show it."
+        ]
+      },
+      tech: ["Electron", "React", "TypeScript", "Vite", "Python", "FastAPI", "PostgreSQL", "Supabase", "Mercado Pago"],
+      links: [
+        { label: { pt: "Ver demonstração em vídeo (LinkedIn)", en: "Watch the video demo (LinkedIn)" }, url: "https://lnkd.in/p/ejztJBSE" }
+      ],
+      linkNote: { pt: "Aplicativo desktop, sem página web. O código é do cliente e fica em repositório privado; a publicação no LinkedIn explica o projeto e mostra o app funcionando.", en: "Desktop app, no web page. The code belongs to the client and lives in a private repository; the LinkedIn post explains the project and shows the app running." },
+      aiNote: false
+    },
     {
       id: "busca-pdf",
       folder: "demos",
