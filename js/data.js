@@ -152,6 +152,40 @@ window.PORTFOLIO = {
         { label: { pt: "Ver código no GitHub", en: "View code on GitHub" }, url: "https://github.com/ExpeditoZ/busca-pdf" }
       ],
       aiNote: true
+    },
+    {
+      id: "balcao",
+      folder: "demos",
+      title: { pt: "Balcão — pedidos offline", en: "Balcão — offline orders" },
+      period: { pt: "PWA · local-first", en: "PWA · local-first" },
+      badge: { pt: "Demo online", en: "Live demo" },
+      badgeKind: "ok",
+      summary: {
+        pt: "App de catálogo, pedidos e estoque para pequenos lojistas. Funciona sem internet, instala no celular e envia pedidos pelo WhatsApp, sem servidor.",
+        en: "Catalog, orders and stock app for small shops. Works offline, installs on the phone and sends orders through WhatsApp, with no server."
+      },
+      highlights: {
+        pt: [
+          "<b>Local-first</b>: banco no próprio aparelho com <b>IndexedDB (Dexie)</b> e telas reativas com <code>useLiveQuery</code>; funciona offline graças a um <b>service worker</b> escrito à mão (PWA instalável).",
+          "Pedido em <b>transação</b>: valida e baixa o estoque e gera o número sequencial “tudo ou nada”; cancelar devolve o estoque.",
+          "<b>Vitrine por link sem backend</b>: o catálogo é compactado (<code>CompressionStream</code>) e vai dentro da URL; o cliente monta o pedido e ele chega pronto no WhatsApp da loja.",
+          "Painel com vendas do dia e da semana, ticket médio, mais vendidos e alerta de estoque; troco, entrega, comprovante para impressão e backup em JSON.",
+          "<b>29 testes</b> unitários e de banco (Vitest) e <b>12 execuções de ponta a ponta</b> com <b>Playwright</b> em desktop e celular, incluindo uso sem internet; deploy só com testes verdes."
+        ],
+        en: [
+          "<b>Local-first</b>: on-device database with <b>IndexedDB (Dexie)</b> and reactive screens via <code>useLiveQuery</code>; works offline through a hand-written <b>service worker</b> (installable PWA).",
+          "Orders in a <b>transaction</b>: stock check, stock decrement and sequential numbering are all-or-nothing; cancelling restores stock.",
+          "<b>Shareable storefront with no backend</b>: the catalog is compressed (<code>CompressionStream</code>) into the URL; customers build the order and it arrives ready on the shop's WhatsApp.",
+          "Dashboard with daily and weekly sales, average ticket, best sellers and low-stock alerts; change calculation, delivery, printable receipt and JSON backup.",
+          "<b>29 unit and database tests</b> (Vitest) and <b>12 end-to-end runs</b> with <b>Playwright</b> on desktop and mobile, including offline use; deploys only when tests pass."
+        ]
+      },
+      tech: ["React", "TypeScript", "PWA", "Service Worker", "IndexedDB", "Dexie", "Vitest", "Playwright", "GitHub Actions"],
+      links: [
+        { label: { pt: "Abrir a demo", en: "Open the demo" }, url: "https://expeditoz.github.io/pedidos-offline/" },
+        { label: { pt: "Ver código no GitHub", en: "View code on GitHub" }, url: "https://github.com/ExpeditoZ/pedidos-offline" }
+      ],
+      aiNote: true
     }
   ],
 
