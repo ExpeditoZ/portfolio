@@ -106,3 +106,7 @@ Tudo fica em `js/data.js`. Cada texto tem `pt` e `en`.
 - [ ] Testar no celular: abrir, fechar janelas, trocar idioma, baixar o PDF.
 - [ ] Depois de ativar o formulário, enviar uma mensagem de teste.
 - [ ] Ver a prévia do link no [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/).
+
+## Cache ao atualizar
+
+Os links para `css/` e `js/` no `index.html` têm `?v=AAAAMMDD` no final. Ao mudar qualquer arquivo dessas pastas, troque esse valor (em todos os links) para os visitantes receberem a versão nova na hora, sem esperar o cache do navegador.
