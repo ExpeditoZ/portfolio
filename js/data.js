@@ -220,6 +220,40 @@ window.PORTFOLIO = {
         { label: { pt: "Ver código no GitHub", en: "View code on GitHub" }, url: "https://github.com/ExpeditoZ/financas" }
       ],
       aiNote: true
+    },
+    {
+      id: "brasil-kit",
+      folder: "demos",
+      title: { pt: "brasil-kit — biblioteca TypeScript", en: "brasil-kit — TypeScript library" },
+      period: { pt: "Biblioteca · zero dependências", en: "Library · zero dependencies" },
+      badge: { pt: "Docs interativas", en: "Interactive docs" },
+      badgeKind: "ok",
+      summary: {
+        pt: "Utilitários brasileiros sem dependências: CPF, CNPJ alfanumérico, CEP, telefone, PIX copia-e-cola com QR Code, boleto e valor por extenso, com site de documentação interativo.",
+        en: "Brazilian utilities with zero dependencies: CPF, alphanumeric CNPJ, postal code, phone, PIX copy-and-paste with QR Code, bank slips and amounts in words, with an interactive docs site."
+      },
+      highlights: {
+        pt: [
+          "<b>Gerador de QR Code escrito do zero</b> (ISO/IEC 18004): versões 1 a 40, quatro níveis de correção com <b>Reed-Solomon</b> e escolha de máscara por penalidade; os testes conferem cada código com um leitor independente.",
+          "<b>PIX copia-e-cola</b> no padrão EMV do Banco Central, com <b>CRC16</b>: gera e lê códigos; testado com o exemplo oficial do manual do BR Code.",
+          "Já suporta o <b>CNPJ alfanumérico</b> emitido pela Receita desde julho de 2026, além de CPF, CEP (com ViaCEP), telefone com DDDs da Anatel e boletos (módulos 10/11 e o recomeço do fator de vencimento em 2025).",
+          "Distribuída sem custo: instalação pelo GitHub (<code>npm install github:ExpeditoZ/brasil-kit</code>, com tipos) ou import direto no navegador do <code>brasil-kit.js</code> servido pelo GitHub Pages.",
+          "<b>65 testes</b> unitários (Vitest) e <b>10 execuções de ponta a ponta</b> com <b>Playwright</b> em desktop e celular; deploy só com testes verdes."
+        ],
+        en: [
+          "<b>QR Code encoder written from scratch</b> (ISO/IEC 18004): versions 1–40, four error-correction levels with <b>Reed-Solomon</b> and penalty-based mask selection; tests check every code with an independent decoder.",
+          "<b>PIX copy-and-paste</b> following the Central Bank's EMV standard with <b>CRC16</b>: generates and parses codes; tested against the official BR Code manual example.",
+          "Supports the <b>alphanumeric CNPJ</b> issued since July 2026, plus CPF, postal code (with ViaCEP), phone numbers with Anatel area codes and bank slips (mod 10/11 and the 2025 due-date factor reset).",
+          "Zero-cost distribution: install from GitHub (<code>npm install github:ExpeditoZ/brasil-kit</code>, with types) or import <code>brasil-kit.js</code> straight from GitHub Pages in the browser.",
+          "<b>65 unit tests</b> (Vitest) and <b>10 end-to-end runs</b> with <b>Playwright</b> on desktop and mobile; deploys only when tests pass."
+        ]
+      },
+      tech: ["TypeScript", "Zero dependências", "QR Code", "Reed-Solomon", "PIX / BR Code", "React", "Vitest", "Playwright", "GitHub Actions"],
+      links: [
+        { label: { pt: "Abrir a documentação", en: "Open the docs" }, url: "https://expeditoz.github.io/brasil-kit/" },
+        { label: { pt: "Ver código no GitHub", en: "View code on GitHub" }, url: "https://github.com/ExpeditoZ/brasil-kit" }
+      ],
+      aiNote: true
     }
   ],
 
