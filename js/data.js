@@ -16,12 +16,12 @@ window.PORTFOLIO = {
     linkedin: "https://www.linkedin.com/in/expedito-farias-de-melo-259b55342/",
     linkedinLabel: "linkedin.com/in/expedito-farias-de-melo",
     summary: {
-      pt: "Desenvolvedor Full Stack Júnior. Construo aplicações web e desktop de ponta a ponta com <b>React, TypeScript, Python/FastAPI e PostgreSQL/Supabase</b>. Entreguei o <b>ProspectFlow</b>, uma aplicação desktop comercial feita sob demanda para um cliente. Também coloquei no ar o <b>VitriniZ</b>, marketplace de comércio local com loja e catálogo reais. Hoje sou estagiário de desenvolvimento na <b>Meridas AI</b> e tutor de Python na <b>Kodland</b>.",
-      en: "Junior Full Stack Developer. I build web and desktop applications end to end with <b>React, TypeScript, Python/FastAPI and PostgreSQL/Supabase</b>. I delivered <b>ProspectFlow</b>, a commercial desktop application built for a client. I also launched <b>VitriniZ</b>, a local-commerce marketplace with a real store and catalog. Today I am a software development intern at <b>Meridas AI</b> and a Python tutor at <b>Kodland</b>."
+      pt: "Desenvolvedor Full Stack Júnior. Construo aplicações web e desktop de ponta a ponta com <b>React, TypeScript, Python/FastAPI e PostgreSQL/Supabase</b>. Entreguei o <b>ProspectFlow</b>, uma aplicação desktop comercial feita sob demanda para um cliente. No GitHub mantenho projetos abertos com demo online, todos com testes automatizados e deploy contínuo: busca com IA rodando no navegador, app offline para lojistas, finanças pessoais, uma biblioteca TypeScript de utilitários brasileiros e um <b>pipeline de dados</b> em Python que se atualiza sozinho todo dia. Hoje sou estagiário de desenvolvimento na <b>Meridas AI</b> e tutor de Python na <b>Kodland</b>.",
+      en: "Junior Full Stack Developer. I build web and desktop applications end to end with <b>React, TypeScript, Python/FastAPI and PostgreSQL/Supabase</b>. I delivered <b>ProspectFlow</b>, a commercial desktop application built for a client. On GitHub I keep open-source projects with live demos, all with automated tests and continuous deployment: AI search running in the browser, an offline app for small shops, personal finance, a TypeScript library of Brazilian utilities and a Python <b>data pipeline</b> that updates itself every day. Today I am a software development intern at <b>Meridas AI</b> and a Python tutor at <b>Kodland</b>."
     },
     tags: {
-      pt: ["Full Stack", "SaaS", "Automação", "IA aplicada", "EdTech"],
-      en: ["Full Stack", "SaaS", "Automation", "Applied AI", "EdTech"]
+      pt: ["Full Stack", "SaaS", "Automação", "IA aplicada", "Dados", "EdTech"],
+      en: ["Full Stack", "SaaS", "Automation", "Applied AI", "Data", "EdTech"]
     },
     education: [
       {
