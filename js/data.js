@@ -254,6 +254,40 @@ window.PORTFOLIO = {
         { label: { pt: "Ver código no GitHub", en: "View code on GitHub" }, url: "https://github.com/ExpeditoZ/brasil-kit" }
       ],
       aiNote: true
+    },
+    {
+      id: "painel-economico",
+      folder: "demos",
+      title: { pt: "Painel econômico — pipeline de dados", en: "Brazil economic dashboard — data pipeline" },
+      period: { pt: "Engenharia de dados · atualiza todo dia", en: "Data engineering · updates daily" },
+      badge: { pt: "Dados ao vivo", en: "Live data" },
+      badgeKind: "ok",
+      summary: {
+        pt: "Pipeline de dados aberto que coleta todo dia Selic, IPCA, dólar e desemprego nas APIs do Banco Central e do IBGE, organiza em camadas bronze, silver e gold, valida a qualidade e publica um painel onde dá para consultar os dados com SQL no navegador.",
+        en: "Open data pipeline that collects Brazil's Selic rate, inflation (IPCA), USD/BRL and unemployment every day from the Central Bank and IBGE APIs, organizes them into bronze, silver and gold layers, validates quality and publishes a dashboard where the data can be queried with SQL in the browser."
+      },
+      highlights: {
+        pt: [
+          "<b>Pipeline em Python</b> agendado no <b>GitHub Actions</b>: carga incremental com sobreposição para pegar correções da fonte, novas tentativas em falhas temporárias e respeito ao limite de 10 anos por consulta da API do Banco Central.",
+          "<b>Arquitetura medalhão</b> com <b>DuckDB</b> e <b>Parquet</b>: bronze guarda a resposta original, silver é tipada e sem duplicatas, gold traz tabelas diária e mensal com IPCA indexado e juro real. Reprocessável e idempotente.",
+          "<b>36 verificações de qualidade</b>, incluindo reconciliar o IPCA 12 meses oficial com o acumulado calculado do mensal; se alguma falhar, nada é gravado nem publicado.",
+          "Consumo sem servidor: site em React no GitHub Pages com gráficos, correção de valores pelo IPCA e <b>console SQL com DuckDB-WASM</b> lendo os Parquet direto do site.",
+          "<b>18 testes</b> do pipeline (pytest, com fontes falsas que imitam as APIs) e <b>testes de ponta a ponta</b> com Playwright em desktop e celular; README com o desenho da arquitetura."
+        ],
+        en: [
+          "<b>Python pipeline</b> scheduled on <b>GitHub Actions</b>: incremental loads with an overlap window to pick up source corrections, retries on transient failures, and the Central Bank API's 10-year-per-request limit respected.",
+          "<b>Medallion architecture</b> with <b>DuckDB</b> and <b>Parquet</b>: bronze keeps the raw response, silver is typed and deduplicated, gold has daily and monthly tables with an IPCA index and real interest rate. Reprocessable and idempotent.",
+          "<b>36 data-quality checks</b>, including reconciling the official 12-month IPCA with the value accumulated from monthly data; if any check fails, nothing is saved or published.",
+          "Serverless consumption: React site on GitHub Pages with charts, inflation adjustment of amounts and a <b>SQL console with DuckDB-WASM</b> reading the Parquet files straight from the site.",
+          "<b>18 pipeline tests</b> (pytest, with fake sources that mimic the APIs) and <b>end-to-end tests</b> with Playwright on desktop and mobile; README with the architecture diagram."
+        ]
+      },
+      tech: ["Python", "DuckDB", "Parquet", "SQL", "GitHub Actions", "pytest", "React", "TypeScript", "DuckDB-WASM", "Playwright"],
+      links: [
+        { label: { pt: "Abrir o painel", en: "Open the dashboard" }, url: "https://expeditoz.github.io/painel-economico/" },
+        { label: { pt: "Ver código no GitHub", en: "View code on GitHub" }, url: "https://github.com/ExpeditoZ/painel-economico" }
+      ],
+      aiNote: true
     }
   ],
 
