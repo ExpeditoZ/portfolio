@@ -92,7 +92,7 @@
   <ul>
     <li>Pipeline agendado que coleta diariamente Selic, IPCA, dólar e desemprego, com carga incremental, novas tentativas em falhas e camadas bronze, silver e gold em Parquet.</li>
     <li>36 verificações de qualidade, incluindo reconciliação entre séries oficiais; se alguma falhar, os dados não são publicados.</li>
-    <li>Site sem servidor com gráficos e consultas SQL executadas no navegador (DuckDB-WASM); 18 testes do pipeline e testes ponta a ponta.</li>
+    <li>Consultas SQL no navegador (DuckDB-WASM); reduziu a reconstrução da camada silver de 17 s para 1 s com inserção em bloco e corrigiu deduplicação não determinística detectada só no CI Linux.</li>
   </ul>
 </div>
 <div class="item">
@@ -100,14 +100,14 @@
   <p class="sub">TypeScript, React, Transformers.js, PDF.js, Web Workers, IndexedDB, Vitest | <a href="https://expeditoz.github.io/busca-pdf/">expeditoz.github.io/busca-pdf</a></p>
   <ul>
     <li>Busca por significado em PDFs com modelo de embeddings executado no próprio navegador, sem servidor e sem enviar os arquivos.</li>
-    <li>Extração de texto, divisão em trechos e indexação em segundo plano com Web Workers, com resultados que mostram o documento e a página do trecho.</li>
+    <li>Melhorou a relevância com fusão ponderada dos rankings (vetores + BM25) e corte relativo ao melhor resultado; indexação em Web Worker e 21 testes unitários.</li>
   </ul>
 </div>
 <div class="item">
   <p class="titulo">Extrato Claro | Finanças pessoais a partir do extrato bancário</p>
   <p class="sub">TypeScript, React, IndexedDB, Vitest, Playwright | <a href="https://expeditoz.github.io/financas/">expeditoz.github.io/financas</a></p>
   <ul>
-    <li>Leitura de extratos OFX e CSV com parsers próprios e importação sem duplicar lançamentos.</li>
+    <li>Parsers próprios de OFX (SGML) e CSV, importação sem duplicar lançamentos e pagamento de fatura tratado como transferência para não contar gastos em dobro.</li>
     <li>Categorização automática em camadas (regras do usuário, correções aprendidas, regras padrão e classificador Naive Bayes), com detecção de gastos recorrentes e orçamentos.</li>
   </ul>
 </div>
@@ -115,14 +115,14 @@
   <p class="titulo">Balcão | App de pedidos offline para pequenos lojistas (PWA)</p>
   <p class="sub">TypeScript, React, PWA, Service Worker, IndexedDB, Playwright | <a href="https://expeditoz.github.io/pedidos-offline/">expeditoz.github.io/pedidos-offline</a></p>
   <ul>
-    <li>Catálogo, pedidos e estoque que funcionam sem internet, instaláveis no celular e com envio de pedidos pelo WhatsApp.</li>
+    <li>Catálogo, pedidos e estoque offline com envio pelo WhatsApp; transações do IndexedDB impedem estoque negativo e o modo offline é validado com Playwright.</li>
   </ul>
 </div>
 <div class="item">
   <p class="titulo">brasil-kit | Biblioteca TypeScript de utilitários brasileiros</p>
   <p class="sub">TypeScript, Vitest, Playwright, GitHub Actions | <a href="https://expeditoz.github.io/brasil-kit/">expeditoz.github.io/brasil-kit</a></p>
   <ul>
-    <li>CPF, CNPJ alfanumérico, CEP, telefone, PIX copia-e-cola, boleto e valor por extenso, sem dependências; gerador de QR Code implementado do zero com Reed-Solomon; 65 testes unitários.</li>
+    <li>CPF, CNPJ alfanumérico, CEP, telefone, PIX copia-e-cola, boleto e valor por extenso, sem dependências; QR Code implementado do zero com Reed-Solomon; trata a virada do fator de vencimento de boletos em 2025; 65 testes unitários.</li>
   </ul>
 </div>
 

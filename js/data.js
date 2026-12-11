@@ -171,14 +171,16 @@ window.PORTFOLIO = {
           "<b>Busca híbrida</b>: vetores (similaridade de cosseno) + <b>BM25</b> implementado do zero, unidos por <b>Reciprocal Rank Fusion</b> ponderado.",
           "Leitura de PDFs com <b>PDF.js</b>: limpeza de rodapés e hifenização, divisão em trechos com sobreposição e pré-visualização da página encontrada.",
           "PDFs, trechos e vetores salvos no <b>IndexedDB</b>: nada é reprocessado e nada sai do computador do usuário.",
-          "21 testes unitários (Vitest) e deploy automático no GitHub Pages pelo <b>GitHub Actions</b>."
+          "21 testes unitários (Vitest) e deploy automático no GitHub Pages pelo <b>GitHub Actions</b>.",
+          "<b>Desafio que resolvi:</b> o primeiro ranking punha um trecho menos relevante em primeiro lugar. Dei mais peso ao sentido na fusão dos rankings (1 contra 0,6) e troquei o limite fixo de similaridade por um <b>corte relativo ao melhor resultado</b>, porque modelos de embedding dão notas parecidas até para textos sem relação."
         ],
         en: [
           "<b>Semantic search</b> with the <b>multilingual-e5-small</b> model (Transformers.js + WebAssembly) running in a <b>Web Worker</b>: a question about absences finds the minimum-attendance rule even without the same words.",
           "<b>Hybrid search</b>: vectors (cosine similarity) + a from-scratch <b>BM25</b>, merged with weighted <b>Reciprocal Rank Fusion</b>.",
           "PDF parsing with <b>PDF.js</b>: footer and hyphenation cleanup, overlapping chunks and a preview of the matching page.",
           "PDFs, chunks and vectors stored in <b>IndexedDB</b>: nothing is reprocessed and nothing leaves the user's computer.",
-          "21 unit tests (Vitest) and automatic deploy to GitHub Pages with <b>GitHub Actions</b>."
+          "21 unit tests (Vitest) and automatic deploy to GitHub Pages with <b>GitHub Actions</b>.",
+          "<b>Challenge I solved:</b> the first ranking put a less relevant passage on top. I gave meaning more weight in the rank fusion (1 vs 0.6) and replaced a fixed similarity threshold with a <b>cutoff relative to the best result</b>, because embedding models give similar scores even to unrelated text."
         ]
       },
       tech: ["React", "TypeScript", "Vite", "Transformers.js", "PDF.js", "IndexedDB", "Vitest", "GitHub Actions"],
@@ -205,14 +207,16 @@ window.PORTFOLIO = {
           "Pedido em <b>transação</b>: valida e baixa o estoque e gera o número sequencial “tudo ou nada”; cancelar devolve o estoque.",
           "<b>Vitrine por link sem backend</b>: o catálogo é compactado (<code>CompressionStream</code>) e vai dentro da URL; o cliente monta o pedido e ele chega pronto no WhatsApp da loja.",
           "Painel com vendas do dia e da semana, ticket médio, mais vendidos e alerta de estoque; troco, entrega, comprovante para impressão e backup em JSON.",
-          "<b>29 testes</b> unitários e de banco (Vitest) e <b>12 execuções de ponta a ponta</b> com <b>Playwright</b> em desktop e celular, incluindo uso sem internet; deploy só com testes verdes."
+          "<b>29 testes</b> unitários e de banco (Vitest) e <b>12 execuções de ponta a ponta</b> com <b>Playwright</b> em desktop e celular, incluindo uso sem internet; deploy só com testes verdes.",
+          "<b>Desafio que resolvi:</b> as telas reagem sozinhas a mudanças no banco e chegavam a mostrar dados pela metade. Agrupei as gravações em <b>transações do IndexedDB</b> (tudo ou nada), o que também garante que o estoque nunca fique negativo. O modo offline foi validado num Chromium real com a rede desligada pelo Playwright."
         ],
         en: [
           "<b>Local-first</b>: on-device database with <b>IndexedDB (Dexie)</b> and reactive screens via <code>useLiveQuery</code>; works offline through a hand-written <b>service worker</b> (installable PWA).",
           "Orders in a <b>transaction</b>: stock check, stock decrement and sequential numbering are all-or-nothing; cancelling restores stock.",
           "<b>Shareable storefront with no backend</b>: the catalog is compressed (<code>CompressionStream</code>) into the URL; customers build the order and it arrives ready on the shop's WhatsApp.",
           "Dashboard with daily and weekly sales, average ticket, best sellers and low-stock alerts; change calculation, delivery, printable receipt and JSON backup.",
-          "<b>29 unit and database tests</b> (Vitest) and <b>12 end-to-end runs</b> with <b>Playwright</b> on desktop and mobile, including offline use; deploys only when tests pass."
+          "<b>29 unit and database tests</b> (Vitest) and <b>12 end-to-end runs</b> with <b>Playwright</b> on desktop and mobile, including offline use; deploys only when tests pass.",
+          "<b>Challenge I solved:</b> screens react to database changes on their own and could show half-written data. I grouped writes into <b>IndexedDB transactions</b> (all or nothing), which also guarantees stock never goes negative. Offline mode was validated in a real Chromium with the network cut by Playwright."
         ]
       },
       tech: ["React", "TypeScript", "PWA", "Service Worker", "IndexedDB", "Dexie", "Vitest", "Playwright", "GitHub Actions"],
@@ -239,14 +243,16 @@ window.PORTFOLIO = {
           "Categorização em camadas: regras do usuário, memória das correções, 94 regras prontas para o comércio brasileiro e um <b>classificador Naive Bayes escrito do zero</b> que aprende com as correções e mostra a confiança.",
           "Corrigir uma categoria pode virar <b>regra</b> aplicada às transações parecidas; correções manuais nunca são sobrescritas.",
           "Painel com gastos por categoria, entradas × saídas de 6 meses, <b>detecção de gastos recorrentes</b> (assinaturas e contas fixas) e orçamento por categoria; gráficos acessíveis com tabela alternativa e tema escuro.",
-          "<b>55 testes</b> unitários e de banco (Vitest) e <b>10 execuções de ponta a ponta</b> com <b>Playwright</b> em desktop e celular; deploy só com testes verdes."
+          "<b>55 testes</b> unitários e de banco (Vitest) e <b>10 execuções de ponta a ponta</b> com <b>Playwright</b> em desktop e celular; deploy só com testes verdes.",
+          "<b>Desafio que resolvi:</b> o pagamento da fatura do cartão contava os gastos duas vezes (as compras já vêm na fatura), e uma correção de categoria não valia para a mesma loja em outros meses. Tratei pagamento de fatura como <b>transferência</b> e criei uma <b>memória por estabelecimento</b> com prioridade sobre o classificador."
         ],
         en: [
           "<b>Hand-written OFX and CSV parsers</b>: detect delimiter, header, columns and Brazilian date and amount formats (Nubank, Inter, split debit/credit columns); <b>stable ids</b> make re-imports duplicate-free.",
           "Layered categorization: user rules, memory of past corrections, 94 built-in rules for Brazilian merchants and a <b>Naive Bayes classifier written from scratch</b> that learns from corrections and shows its confidence.",
           "A correction can become a <b>rule</b> applied to similar transactions; manual corrections are never overwritten.",
           "Dashboard with spending by category, 6-month income vs. expenses, <b>recurring expense detection</b> (subscriptions and fixed bills) and per-category budgets; accessible charts with a table view and dark theme.",
-          "<b>55 unit and database tests</b> (Vitest) and <b>10 end-to-end runs</b> with <b>Playwright</b> on desktop and mobile; deploys only when tests pass."
+          "<b>55 unit and database tests</b> (Vitest) and <b>10 end-to-end runs</b> with <b>Playwright</b> on desktop and mobile; deploys only when tests pass.",
+          "<b>Challenge I solved:</b> paying the credit-card bill counted spending twice (purchases already come in the card statement), and a category fix did not carry over to the same store in other months. I treated bill payments as <b>transfers</b> and added a <b>per-merchant memory</b> that takes priority over the classifier."
         ]
       },
       tech: ["React", "TypeScript", "IndexedDB", "Dexie", "Naive Bayes", "OFX/CSV", "Vitest", "Playwright", "GitHub Actions"],
@@ -273,14 +279,16 @@ window.PORTFOLIO = {
           "<b>PIX copia-e-cola</b> no padrão EMV do Banco Central, com <b>CRC16</b>: gera e lê códigos; testado com o exemplo oficial do manual do BR Code.",
           "Já suporta o <b>CNPJ alfanumérico</b> emitido pela Receita desde julho de 2026, além de CPF, CEP (com ViaCEP), telefone com DDDs da Anatel e boletos (módulos 10/11 e o recomeço do fator de vencimento em 2025).",
           "Distribuída sem custo: instalação pelo GitHub (<code>npm install github:ExpeditoZ/brasil-kit</code>, com tipos) ou import direto no navegador do <code>brasil-kit.js</code> servido pelo GitHub Pages.",
-          "<b>65 testes</b> unitários (Vitest) e <b>10 execuções de ponta a ponta</b> com <b>Playwright</b> em desktop e celular; deploy só com testes verdes."
+          "<b>65 testes</b> unitários (Vitest) e <b>10 execuções de ponta a ponta</b> com <b>Playwright</b> em desktop e celular; deploy só com testes verdes.",
+          "<b>Desafio que resolvi:</b> o fator de vencimento dos boletos chegou a 9999 em 2025 e recomeçou em 1000, então um mesmo fator tem duas datas possíveis. A biblioteca escolhe a <b>data mais próxima de uma referência</b>. Também cobri telefones digitados com zero e código de operadora."
         ],
         en: [
           "<b>QR Code encoder written from scratch</b> (ISO/IEC 18004): versions 1–40, four error-correction levels with <b>Reed-Solomon</b> and penalty-based mask selection; tests check every code with an independent decoder.",
           "<b>PIX copy-and-paste</b> following the Central Bank's EMV standard with <b>CRC16</b>: generates and parses codes; tested against the official BR Code manual example.",
           "Supports the <b>alphanumeric CNPJ</b> issued since July 2026, plus CPF, postal code (with ViaCEP), phone numbers with Anatel area codes and bank slips (mod 10/11 and the 2025 due-date factor reset).",
           "Zero-cost distribution: install from GitHub (<code>npm install github:ExpeditoZ/brasil-kit</code>, with types) or import <code>brasil-kit.js</code> straight from GitHub Pages in the browser.",
-          "<b>65 unit tests</b> (Vitest) and <b>10 end-to-end runs</b> with <b>Playwright</b> on desktop and mobile; deploys only when tests pass."
+          "<b>65 unit tests</b> (Vitest) and <b>10 end-to-end runs</b> with <b>Playwright</b> on desktop and mobile; deploys only when tests pass.",
+          "<b>Challenge I solved:</b> the bank-slip due-date factor reached 9999 in 2025 and restarted at 1000, so one factor maps to two possible dates. The library picks the <b>date closest to a reference</b>. I also handled phone numbers typed with a leading zero and carrier code."
         ]
       },
       tech: ["TypeScript", "Zero dependências", "QR Code", "Reed-Solomon", "PIX / BR Code", "React", "Vitest", "Playwright", "GitHub Actions"],
@@ -307,14 +315,16 @@ window.PORTFOLIO = {
           "<b>Arquitetura medalhão</b> com <b>DuckDB</b> e <b>Parquet</b>: bronze guarda a resposta original, silver é tipada e sem duplicatas, gold traz tabelas diária e mensal com IPCA indexado e juro real. Reprocessável e idempotente.",
           "<b>36 verificações de qualidade</b>, incluindo reconciliar o IPCA 12 meses oficial com o acumulado calculado do mensal; se alguma falhar, nada é gravado nem publicado.",
           "Consumo sem servidor: site em React no GitHub Pages com gráficos, correção de valores pelo IPCA e <b>console SQL com DuckDB-WASM</b> lendo os Parquet direto do site.",
-          "<b>18 testes</b> do pipeline (pytest, com fontes falsas que imitam as APIs) e <b>testes de ponta a ponta</b> com Playwright em desktop e celular; README com o desenho da arquitetura."
+          "<b>18 testes</b> do pipeline (pytest, com fontes falsas que imitam as APIs) e <b>testes de ponta a ponta</b> com Playwright em desktop e celular; README com o desenho da arquitetura.",
+          "<b>Desafio que resolvi:</b> os testes passavam no Windows e falhavam no Linux do CI. Duas coletas no mesmo segundo empatavam e a deduplicação podia manter o valor antigo; usei a <b>posição no bronze como desempate</b>. Também reduzi a reconstrução da silver de <b>17 s para 1 s</b> trocando inserção linha a linha por inserção em bloco."
         ],
         en: [
           "<b>Python pipeline</b> scheduled on <b>GitHub Actions</b>: incremental loads with an overlap window to pick up source corrections, retries on transient failures, and the Central Bank API's 10-year-per-request limit respected.",
           "<b>Medallion architecture</b> with <b>DuckDB</b> and <b>Parquet</b>: bronze keeps the raw response, silver is typed and deduplicated, gold has daily and monthly tables with an IPCA index and real interest rate. Reprocessable and idempotent.",
           "<b>36 data-quality checks</b>, including reconciling the official 12-month IPCA with the value accumulated from monthly data; if any check fails, nothing is saved or published.",
           "Serverless consumption: React site on GitHub Pages with charts, inflation adjustment of amounts and a <b>SQL console with DuckDB-WASM</b> reading the Parquet files straight from the site.",
-          "<b>18 pipeline tests</b> (pytest, with fake sources that mimic the APIs) and <b>end-to-end tests</b> with Playwright on desktop and mobile; README with the architecture diagram."
+          "<b>18 pipeline tests</b> (pytest, with fake sources that mimic the APIs) and <b>end-to-end tests</b> with Playwright on desktop and mobile; README with the architecture diagram.",
+          "<b>Challenge I solved:</b> tests passed on Windows and failed on the Linux CI. Two loads in the same second tied and deduplication could keep the old value; I used the <b>position in the bronze layer as a tiebreaker</b>. I also cut the silver rebuild from <b>17 s to 1 s</b> by replacing row-by-row inserts with a bulk insert."
         ]
       },
       tech: ["Python", "DuckDB", "Parquet", "SQL", "GitHub Actions", "pytest", "React", "TypeScript", "DuckDB-WASM", "Playwright"],
@@ -367,7 +377,7 @@ window.PORTFOLIO = {
   ],
 
   resume: {
-    file: "cv/curriculo-expedito-farias.pdf?v=20261211",
+    file: "cv/curriculo-expedito-farias.pdf?v=20261211b",
     fileName: "curriculo-expedito-farias.pdf",
     size: "100 KB",
     pages: 2,
