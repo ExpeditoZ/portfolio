@@ -94,7 +94,7 @@ Tudo fica em `js/data.js`. Cada texto tem `pt` e `en`.
 
 - **Novo projeto**: copie um bloco de `projects`, mude o `id` (ele vira o link `#projetos/id`), escolha a `folder` (`produtos` ou `projetos`) e preencha os textos. Para mostrar o selo amarelo, use `badgeKind: "wip"`; para o verde, use `badgeKind: "ok"`.
 - **Links do projeto**: use `links: [{ label: { pt: "...", en: "..." }, url: "https://..." }]`.
-- **Currículo novo**: substitua `cv/curriculo-expedito-farias.pdf`, mantendo o mesmo nome, e atualize `size` e `pages` em `resume` no `data.js`.
+- **Currículo novo**: edite `cv/curriculo.html` e gere o PDF de novo (veja a seção **Currículo** abaixo).
 - **Foto**: substitua `assets/avatar.jpg` por outra imagem quadrada (320×320 já basta), com o mesmo nome.
 - **Nome do sistema**: troque "ExpeditOS" em `js/i18n.js` e em `index.html`.
 - **Cores**: estão no topo de `css/style.css`, em `:root` (céu, lua, serra, barro, janelas).
@@ -110,3 +110,13 @@ Tudo fica em `js/data.js`. Cada texto tem `pt` e `en`.
 ## Cache ao atualizar
 
 Os links para `css/` e `js/` no `index.html` têm `?v=AAAAMMDD` no final. Ao mudar qualquer arquivo dessas pastas, troque esse valor (em todos os links) para os visitantes receberem a versão nova na hora, sem esperar o cache do navegador.
+
+## Currículo
+
+O PDF em `cv/curriculo-expedito-farias.pdf` é gerado a partir de `cv/curriculo.html` (layout de uma coluna, só texto, bom para sistemas de triagem). Para atualizar, edite o HTML e gere o PDF com o Edge, que já vem no Windows (no PowerShell, dentro da pasta do portfólio):
+
+```powershell
+& "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe" --headless --no-pdf-header-footer --print-to-pdf="$PWD\cv\curriculo-expedito-farias.pdf" "$PWD\cv\curriculo.html"
+```
+
+O Edge pode mostrar linhas `ERROR ... task_manager` no terminal: são inofensivas, o PDF é gravado normalmente. Depois troque o `?v=` do campo `resume.file` em `js/data.js` (e o tamanho, se mudar) para o navegador não mostrar a versão antiga.
