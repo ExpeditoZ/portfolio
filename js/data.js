@@ -377,7 +377,7 @@ window.PORTFOLIO = {
   ],
 
   resume: {
-    file: "cv/curriculo-expedito-farias.pdf?v=20261211b",
+    file: "cv/curriculo-expedito-farias.pdf?v=20261211c",
     fileName: "curriculo-expedito-farias.pdf",
     size: "100 KB",
     pages: 2,
